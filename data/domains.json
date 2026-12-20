@@ -1,0 +1,56 @@
+{
+  "schema": "anthropic-dns-blocklist/v1",
+  "description": "Anthropic domain registry for DNS sinkhole generation, split into core and opt-in extended tiers.",
+  "tiers": {
+    "core": {
+      "description": "Anthropic and Claude domains plus API/telemetry endpoints. Safe default: blocks nothing outside Anthropic itself.",
+      "categories": {
+        "core_web": {
+          "description": "Anthropic and Claude web properties.",
+          "domains": [
+            "anthropic.com",
+            "claude.ai",
+            "claude.com",
+            "clau.de",
+            "anthropic.ai",
+            "claude.dev",
+            "console.anthropic.com",
+            "platform.claude.com",
+            "support.claude.com",
+            "docs.anthropic.com",
+            "status.anthropic.com"
+          ]
+        },
+        "core_api_telemetry": {
+          "description": "API endpoints and telemetry/analytics infrastructure.",
+          "domains": [
+            "api.anthropic.com",
+            "statsig.anthropic.com",
+            "sentry.anthropic.com",
+            "assets.anthropic.com",
+            "a-cdn.anthropic.com",
+            "servd-anthropic-website.b-cdn.net",
+            "claude.googleapis.com"
+          ]
+        }
+      }
+    },
+    "extended": {
+      "description": "OPT-IN tier: domains of Anthropic-controlled subsidiaries, acquisitions, and joint ventures. Includes developer tooling you may use deliberately (bun.sh). Subscribe to extended only if you intend to block these too.",
+      "categories": {
+        "extended_controlled": {
+          "description": "Anthropic-controlled companies and products per MITNA-1.0 Section 2(a)(ii): Bun (Oven), Stainless, Vercept, Humanloop and related properties.",
+          "domains": [
+            "bun.sh",
+            "bun.com",
+            "oven.sh",
+            "stainless.com",
+            "stainlessapi.com",
+            "humanloop.com",
+            "vercept.com"
+          ]
+        }
+      }
+    }
+  }
+}

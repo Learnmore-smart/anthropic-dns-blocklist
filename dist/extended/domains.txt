@@ -1,0 +1,27 @@
+# anthropic-dns-blocklist (extended tier) - 25 domains
+# https://github.com/Learnmore-smart/anthropic-dns-blocklist
+a-cdn.anthropic.com
+anthropic.ai
+anthropic.com
+api.anthropic.com
+assets.anthropic.com
+bun.com
+bun.sh
+clau.de
+claude.ai
+claude.com
+claude.dev
+claude.googleapis.com
+console.anthropic.com
+docs.anthropic.com
+humanloop.com
+oven.sh
+platform.claude.com
+sentry.anthropic.com
+servd-anthropic-website.b-cdn.net
+stainless.com
+stainlessapi.com
+statsig.anthropic.com
+status.anthropic.com
+support.claude.com
+vercept.com

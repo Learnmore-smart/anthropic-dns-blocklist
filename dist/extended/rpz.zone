@@ -1,0 +1,56 @@
+; anthropic-dns-blocklist (extended tier) - 25 domains
+; https://github.com/Learnmore-smart/anthropic-dns-blocklist
+$TTL 300
+@ IN SOA localhost. root.localhost. (1 300 60 86400 60)
+@ IN NS localhost.
+
+a-cdn.anthropic.com CNAME .
+*.a-cdn.anthropic.com CNAME .
+anthropic.ai CNAME .
+*.anthropic.ai CNAME .
+anthropic.com CNAME .
+*.anthropic.com CNAME .
+api.anthropic.com CNAME .
+*.api.anthropic.com CNAME .
+assets.anthropic.com CNAME .
+*.assets.anthropic.com CNAME .
+bun.com CNAME .
+*.bun.com CNAME .
+bun.sh CNAME .
+*.bun.sh CNAME .
+clau.de CNAME .
+*.clau.de CNAME .
+claude.ai CNAME .
+*.claude.ai CNAME .
+claude.com CNAME .
+*.claude.com CNAME .
+claude.dev CNAME .
+*.claude.dev CNAME .
+claude.googleapis.com CNAME .
+*.claude.googleapis.com CNAME .
+console.anthropic.com CNAME .
+*.console.anthropic.com CNAME .
+docs.anthropic.com CNAME .
+*.docs.anthropic.com CNAME .
+humanloop.com CNAME .
+*.humanloop.com CNAME .
+oven.sh CNAME .
+*.oven.sh CNAME .
+platform.claude.com CNAME .
+*.platform.claude.com CNAME .
+sentry.anthropic.com CNAME .
+*.sentry.anthropic.com CNAME .
+servd-anthropic-website.b-cdn.net CNAME .
+*.servd-anthropic-website.b-cdn.net CNAME .
+stainless.com CNAME .
+*.stainless.com CNAME .
+stainlessapi.com CNAME .
+*.stainlessapi.com CNAME .
+statsig.anthropic.com CNAME .
+*.statsig.anthropic.com CNAME .
+status.anthropic.com CNAME .
+*.status.anthropic.com CNAME .
+support.claude.com CNAME .
+*.support.claude.com CNAME .
+vercept.com CNAME .
+*.vercept.com CNAME .
